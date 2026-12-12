@@ -17,7 +17,7 @@ const PRODUCTOS = [
   { nombre: "IMPERIO", tipo: "Beat", descripcion: "", precio: "$50.000", imagen: "img/beat-05.jpg", audio: "audio/imperio-preview.mp3", enlace: "#" },
 
   { nombre: "OLVIDAR", tipo: "Beat", descripcion: "", precio: "$50.000", imagen: "img/beat-07.jpg", audio: "audio/olvidar-preview.mp3", enlace: "#" },
-  { nombre: "SOLIDO", tipo: "Beat", descripcion: "", precio: "$50.000", imagen: "img/beat-08.jpg", audio: "audio/solido-preview.mp3", enlace: "#" },
+  
   { nombre: "SOMBRA", tipo: "Beat", descripcion: "", precio: "$50.000", imagen: "img/beat-09.jpg", audio: "audio/sombra-preview.mp3", enlace: "#" },
   { nombre: "AURORA", tipo: "Beat", descripcion: "", precio: "$50.000", imagen: "img/aurora.jpg", audio: "audio/aurora-preview.mp3", enlace: "#" }
 ];
